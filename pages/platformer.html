@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мини-платформер</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    canvas {
+      background: linear-gradient(to bottom, #87ceeb, #4ca1af);
+      display: block;
+      margin: 30px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+    .back-btn {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">GameDev Гайды</h1>
+    <nav class="main-nav">
+      <a href="/index.html">Главная</a>
+      <a href="/pages/start.html">Гайды</a>
+      <a href="/pages/examples.html" class="active">Примеры</a>
+    </nav>
+  </header>
+
+  <main class="unity-container">
+    <section class="unity-intro">
+      <h1>Мини-платформер</h1>
+      <p>Используй клавиши <strong>A</strong> и <strong>D</strong> для движения, <strong>Пробел</strong> — прыжок.</p>
+
+      <canvas id="game" width="600" height="400"></canvas>
+
+      <div class="back-btn">
+        <a href="/pages/examples.html" class="btn">← Назад к примерам</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подключаем JS -->
+  <script src="/js/platformer.js"></script>
+</body>
+</html>
